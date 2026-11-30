@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-11-30T09:18:09.313909+00:00",
-  "total_pln": 1062617.2874055349,
+  "last_checked": "2026-11-30T22:47:10.319508+00:00",
+  "total_pln": 1062816.4679384355,
   "groups": [
     {
       "name": "Kryptowaluty",
@@ -9,75 +9,75 @@
         {
           "label": "Bitcoin",
           "amount": 0.04281247,
-          "unit_pln": 242640,
-          "value_pln": 10388.0177208,
-          "change_24h": 1.2318961818580945
+          "unit_pln": 241717,
+          "value_pln": 10348.50181099,
+          "change_24h": -0.18573785402151596
         },
         {
           "label": "Cosmos",
           "amount": 29.2935,
-          "unit_pln": 4.83,
-          "value_pln": 141.487605,
-          "change_24h": 3.449783786032202
+          "unit_pln": 4.77,
+          "value_pln": 139.729995,
+          "change_24h": 2.1011460432361613
         },
         {
           "label": "Ethereum",
           "amount": 0.01175,
-          "unit_pln": 6763.85,
-          "value_pln": 79.4752375,
-          "change_24h": 1.9995297736030333
+          "unit_pln": 6776.49,
+          "value_pln": 79.6237575,
+          "change_24h": 1.4677564700967067
         },
         {
           "label": "MANA",
           "amount": 5300,
-          "unit_pln": 0.222599,
-          "value_pln": 1179.7747,
-          "change_24h": 1.5612600769047256
+          "unit_pln": 0.22945,
+          "value_pln": 1216.085,
+          "change_24h": 4.689621814950284
         },
         {
           "label": "Pepe",
           "amount": 526749331,
-          "unit_pln": 1.438e-05,
-          "value_pln": 7574.65537978,
-          "change_24h": 5.817207993874125
+          "unit_pln": 1.447e-05,
+          "value_pln": 7622.06281957,
+          "change_24h": 3.821900703929995
         },
         {
           "label": "Dogecoin",
           "amount": 10032,
-          "unit_pln": 0.235111,
-          "value_pln": 2358.633552,
-          "change_24h": 3.1893117061588656
+          "unit_pln": 0.240923,
+          "value_pln": 2416.939536,
+          "change_24h": 4.255187656543185
         },
         {
           "label": "JasmyCoin",
           "amount": 101917,
-          "unit_pln": 0.0124161,
-          "value_pln": 1265.4116637,
-          "change_24h": 0.9401355392097508
+          "unit_pln": 0.01233288,
+          "value_pln": 1256.9301309599998,
+          "change_24h": 2.1298893954274334
         },
         {
           "label": "Shiba Inu",
           "amount": 100664146,
-          "unit_pln": 1.484e-05,
-          "value_pln": 1493.85592664,
-          "change_24h": 3.4076565731490627
+          "unit_pln": 1.501e-05,
+          "value_pln": 1510.96883146,
+          "change_24h": 4.060635545054949
         },
         {
           "label": "BONK",
           "amount": 101080117,
-          "unit_pln": 8.53e-06,
-          "value_pln": 862.21339801,
-          "change_24h": 3.1982544992755204
+          "unit_pln": 8.7e-06,
+          "value_pln": 879.3970178999999,
+          "change_24h": 4.877072145247993
         },
         {
           "label": "TRUMP",
           "amount": 12,
-          "unit_pln": 2.84,
-          "value_pln": 34.08,
-          "change_24h": -5.886831222682534
+          "unit_pln": 3.05,
+          "value_pln": 36.599999999999994,
+          "change_24h": 7.419154219744501
         }
       ],
-      "total_pln": 25377.605183430005
+      "total_pln": 25506.838899379996
     },
     {
       "name": "Metale",
@@ -86,23 +86,23 @@
         {
           "label": "Złoto (sztabka 100 g)",
           "amount": 3.2151,
-          "unit_pln": 15007.136266514435,
-          "value_pln": 48249.02749373683
+          "unit_pln": 15002.874542094458,
+          "value_pln": 48235.32574177973
         },
         {
           "label": "Srebro (10 × 1 oz)",
           "amount": 10,
-          "unit_pln": 180.23161392921222,
-          "value_pln": 1802.3161392921222
+          "unit_pln": 177.33059548254622,
+          "value_pln": 1773.305954825462
         },
         {
           "label": "Miedź (sztabka 1 kg)",
           "amount": 32.15,
-          "unit_pln": 1.2232914695808188,
-          "value_pln": 39.329704682136054
+          "unit_pln": 1.2320328542094456,
+          "value_pln": 39.61074651436159
         }
       ],
-      "total_pln": 50090.673337711094
+      "total_pln": 50048.242443119554
     },
     {
       "name": "Akcje / ETF",
@@ -111,19 +111,19 @@
         {
           "label": "Vanguard FTSE All-World",
           "amount": 4.83102181,
-          "unit_pln": 748.3692252703065,
-          "value_pln": 3615.388049213654,
-          "change_24h": 1.4905477460009744
+          "unit_pln": 750.9283700952977,
+          "value_pln": 3627.7513336781353,
+          "change_24h": 1.6965584100824112
         },
         {
           "label": "Take-Two Interactive",
           "amount": 2.69891918,
-          "unit_pln": 938.7538737563203,
-          "value_pln": 2533.6208351802316,
-          "change_24h": 10.337886412652765
+          "unit_pln": 975.811088295688,
+          "value_pln": 2633.6352622579057,
+          "change_24h": 13.147619047619056
         }
       ],
-      "total_pln": 6149.008884393886
+      "total_pln": 6261.386595936041
     },
     {
       "name": "Nieruchomości i pojazdy",
