@@ -43,7 +43,8 @@ HEADERS = {
     ),
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "pl-PL,pl;q=0.9,en;q=0.8",
-    "Accept-Encoding": "gzip, deflate, br",
+    # No "br": requests can't decode Brotli without the extra package
+    "Accept-Encoding": "gzip, deflate",
     "Cache-Control": "no-cache",
 }
 
