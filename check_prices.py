@@ -7,6 +7,7 @@ Run by GitHub Actions on a schedule — no browser needed (prices are SSR).
 
 import re
 import sys
+import time
 import json
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -81,12 +82,26 @@ def resolve_date(day: int, month_abbr: str) -> str | None:
     return candidate.strftime("%Y-%m-%d")
 
 
+def fetch(url: str, attempts: int = 3) -> requests.Response:
+    """GET with retries — r.pl sometimes stalls on the large GDN page."""
+    for i in range(1, attempts + 1):
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=(10, 60))
+            resp.raise_for_status()
+            return resp
+        except requests.RequestException as exc:
+            print(f"   attempt {i}/{attempts} failed: {exc}")
+            if i == attempts:
+                raise
+            time.sleep(5 * i)
+
+
 def scrape(route: dict) -> dict:
     print(f"\n── {route['name']} ──")
     print(f"   URL: {route['url']}")
 
     try:
-        resp = requests.get(route["url"], headers=HEADERS, timeout=30)
+        resp = fetch(route["url"])
         print(f"   HTTP {resp.status_code}  |  {len(resp.text):,} chars")
 
         # Debug: show a snippet to confirm we're getting real content
@@ -177,9 +192,8 @@ def scrape_roundtrip() -> dict:
     }
 
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=30)
+        resp = fetch(url)
         print(f"   HTTP {resp.status_code}  |  {len(resp.text):,} chars")
-        resp.raise_for_status()
     except requests.RequestException as exc:
         print(f"   FETCH ERROR: {exc}")
         result["error"] = str(exc)
