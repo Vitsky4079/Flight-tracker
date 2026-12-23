@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-22T20:56:01.747505+00:00",
-  "total_pln": 1060541.4650606173,
+  "last_checked": "2026-12-23T00:57:12.929492+00:00",
+  "total_pln": 1060594.9131308969,
   "groups": [
     {
       "name": "Kryptowaluty",
@@ -9,75 +9,75 @@
         {
           "label": "Bitcoin",
           "amount": 0.04281247,
-          "unit_pln": 194873,
-          "value_pln": 8342.99446631,
-          "change_24h": 5.4298505885205115
+          "unit_pln": 196937,
+          "value_pln": 8431.35940439,
+          "change_24h": 5.876850867954149
         },
         {
           "label": "Cosmos",
           "amount": 29.2935,
-          "unit_pln": 3.88,
-          "value_pln": 113.65878000000001,
-          "change_24h": 4.2341291172492435
+          "unit_pln": 3.96,
+          "value_pln": 116.00226,
+          "change_24h": 7.187819421146796
         },
         {
           "label": "Ethereum",
           "amount": 0.01175,
-          "unit_pln": 6307.64,
-          "value_pln": 74.11477000000001,
-          "change_24h": 3.8420324383954965
+          "unit_pln": 6339.0,
+          "value_pln": 74.48325,
+          "change_24h": 3.3108086141255244
         },
         {
           "label": "MANA",
           "amount": 5300,
-          "unit_pln": 0.192952,
-          "value_pln": 1022.6456000000001,
-          "change_24h": 0.9758135559248196
+          "unit_pln": 0.194743,
+          "value_pln": 1032.1379,
+          "change_24h": 1.6614133454124151
         },
         {
           "label": "Pepe",
           "amount": 526749331,
-          "unit_pln": 1.68e-05,
-          "value_pln": 8849.388760799999,
-          "change_24h": 5.240057338631153
+          "unit_pln": 1.646e-05,
+          "value_pln": 8670.29398826,
+          "change_24h": 1.9597038205726522
         },
         {
           "label": "Dogecoin",
           "amount": 10032,
-          "unit_pln": 0.208465,
-          "value_pln": 2091.32088,
-          "change_24h": 6.698032618005683
+          "unit_pln": 0.20816,
+          "value_pln": 2088.26112,
+          "change_24h": 6.038880329094002
         },
         {
           "label": "JasmyCoin",
           "amount": 101917,
-          "unit_pln": 0.01089134,
-          "value_pln": 1110.01269878,
-          "change_24h": -0.24282525545421849
+          "unit_pln": 0.01099146,
+          "value_pln": 1120.2166288199999,
+          "change_24h": 1.9588207127646802
         },
         {
           "label": "Shiba Inu",
           "amount": 100664146,
-          "unit_pln": 1.329e-05,
-          "value_pln": 1337.82650034,
-          "change_24h": 3.945142856033473
+          "unit_pln": 1.333e-05,
+          "value_pln": 1341.85306618,
+          "change_24h": 3.587689041504046
         },
         {
           "label": "BONK",
           "amount": 101080117,
           "unit_pln": 8.03e-06,
           "value_pln": 811.6733395099999,
-          "change_24h": 1.9406650972669033
+          "change_24h": 2.6020267089218763
         },
         {
           "label": "TRUMP",
           "amount": 12,
-          "unit_pln": 3.07,
-          "value_pln": 36.839999999999996,
-          "change_24h": 1.6556311625637299
+          "unit_pln": 3.12,
+          "value_pln": 37.44,
+          "change_24h": 3.7513404226715017
         }
       ],
-      "total_pln": 23790.475795739996
+      "total_pln": 23723.720957159992
     },
     {
       "name": "Metale",
@@ -86,14 +86,14 @@
         {
           "label": "Złoto (sztabka 100 g)",
           "amount": 3.2151,
-          "unit_pln": 14927.499046038989,
-          "value_pln": 47992.98807542234
+          "unit_pln": 14962.712608875985,
+          "value_pln": 48106.20222443128
         },
         {
           "label": "Srebro (10 × 1 oz)",
           "amount": 10,
-          "unit_pln": 171.8042347573621,
-          "value_pln": 1718.042347573621
+          "unit_pln": 172.50311074243052,
+          "value_pln": 1725.0311074243052
         },
         {
           "label": "Miedź (sztabka 1 kg)",
@@ -102,7 +102,7 @@
           "value_pln": 40.005046770000185
         }
       ],
-      "total_pln": 49751.035469765964
+      "total_pln": 49871.23837862559
     },
     {
       "name": "Akcje / ETF",
