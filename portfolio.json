@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-25T06:46:49.263356+00:00",
-  "total_pln": 1061147.7569633515,
+  "last_checked": "2026-12-25T14:27:31.079932+00:00",
+  "total_pln": 1061248.0840603015,
   "groups": [
     {
       "name": "Kryptowaluty",
@@ -9,75 +9,75 @@
         {
           "label": "Bitcoin",
           "amount": 0.04281247,
-          "unit_pln": 205174,
-          "value_pln": 8784.00571978,
-          "change_24h": 3.783654102125237
+          "unit_pln": 204874,
+          "value_pln": 8771.16197878,
+          "change_24h": 2.431017588830121
         },
         {
           "label": "Cosmos",
           "amount": 29.2935,
-          "unit_pln": 3.99,
-          "value_pln": 116.881065,
-          "change_24h": 1.1325991873237613
+          "unit_pln": 3.97,
+          "value_pln": 116.295195,
+          "change_24h": 0.5829216322457264
         },
         {
           "label": "Ethereum",
           "amount": 0.01175,
-          "unit_pln": 6493.72,
-          "value_pln": 76.30121,
-          "change_24h": 1.4770868228005107
+          "unit_pln": 6550.85,
+          "value_pln": 76.9724875,
+          "change_24h": 1.254483307740964
         },
         {
           "label": "MANA",
           "amount": 5300,
-          "unit_pln": 0.196654,
-          "value_pln": 1042.2662,
-          "change_24h": 1.377219447116268
+          "unit_pln": 0.1952,
+          "value_pln": 1034.5600000000002,
+          "change_24h": 0.2211549156992329
         },
         {
           "label": "Pepe",
           "amount": 526749331,
-          "unit_pln": 1.615e-05,
-          "value_pln": 8507.00169565,
-          "change_24h": -0.054797917910081095
+          "unit_pln": 1.637e-05,
+          "value_pln": 8622.88654847,
+          "change_24h": 1.7291147219493805
         },
         {
           "label": "Dogecoin",
           "amount": 10032,
-          "unit_pln": 0.208138,
-          "value_pln": 2088.040416,
-          "change_24h": 0.21213204065366198
+          "unit_pln": 0.208319,
+          "value_pln": 2089.856208,
+          "change_24h": 0.44210287302080636
         },
         {
           "label": "JasmyCoin",
           "amount": 101917,
-          "unit_pln": 0.01115486,
-          "value_pln": 1136.86986662,
-          "change_24h": -0.6087323217479538
+          "unit_pln": 0.01120823,
+          "value_pln": 1142.30917691,
+          "change_24h": -0.13187224177625537
         },
         {
           "label": "Shiba Inu",
           "amount": 100664146,
-          "unit_pln": 1.343e-05,
-          "value_pln": 1351.91948078,
-          "change_24h": 1.2469644660149561
+          "unit_pln": 1.335e-05,
+          "value_pln": 1343.8663491,
+          "change_24h": 0.3750620539855439
         },
         {
           "label": "BONK",
           "amount": 101080117,
-          "unit_pln": 8.21e-06,
-          "value_pln": 829.86776057,
-          "change_24h": 1.8212813882872707
+          "unit_pln": 8.27e-06,
+          "value_pln": 835.9325675900001,
+          "change_24h": 2.6207272870740512
         },
         {
           "label": "TRUMP",
           "amount": 12,
-          "unit_pln": 3.22,
-          "value_pln": 38.64,
-          "change_24h": 2.1678264176143918
+          "unit_pln": 3.19,
+          "value_pln": 38.28,
+          "change_24h": 0.822853575032226
         }
       ],
-      "total_pln": 23971.7934144
+      "total_pln": 24072.12051135
     },
     {
       "name": "Metale",
