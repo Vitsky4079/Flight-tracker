@@ -1,19 +1,14 @@
 {
-  "last_checked": "2027-01-01T20:12:42.851706+00:00",
+  "last_checked": "2027-01-02T01:24:25.486831+00:00",
   "threshold": 500,
   "roundtrip_threshold": 1000,
   "routes": [
     {
       "name": "GDN → Marsa Alam",
       "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam?skad=GDN&oneWay=true&wiek=1996-06-14",
-      "cheapest_price": 249,
-      "cheapest_date": "2027-01-02",
-      "alerts": [
-        {
-          "date": "2027-01-02",
-          "price": 249
-        }
-      ]
+      "cheapest_price": 1099,
+      "cheapest_date": "2027-01-09",
+      "alerts": []
     },
     {
       "name": "Marsa Alam → GDN",
@@ -25,16 +20,16 @@
   ],
   "roundtrip": {
     "name": "GDN ↔ Marsa Alam",
-    "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam?skad=GDN&oneWay=false&wiek=1996-06-14&data=2027-01-02",
+    "url": "https://r.pl/bilety-czarterowe/egipt/marsa-alam?skad=GDN&oneWay=false&wiek=1996-06-14&data=2027-01-09",
     "threshold": 1000,
-    "cheapest_total": 2039,
+    "cheapest_total": 1499,
     "out": {
       "date": "2027-01-09",
       "price": 600
     },
     "ret": {
       "date": "2027-01-17",
-      "price": 1439
+      "price": 899
     },
     "alert": false
   }
